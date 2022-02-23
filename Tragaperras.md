@@ -11,4 +11,4 @@ Para ganar puntos tienen que salir una pareja o un trio de la misma imagen, depe
 
 En la tabla de Pagos se puede ver lo que vale cada fruta y el respectivo multiplicador
 
-Aqui iría la imagen
+![image](https://user-images.githubusercontent.com/90903717/155395778-1162173c-c6a0-48fa-bbe7-436c4fed3303.png)
