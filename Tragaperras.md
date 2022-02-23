@@ -5,7 +5,7 @@ Este juego consiste en multiplicar, rapido y facil, los puntos conseguidos en lo
 
 
 ### Como jugar
-Para poder jugar tienes que poner la cantidad de puntos que quieres apostar. Una vez puesto los puntos le das al boton de Apuesta el cual comenzará a girar las frutas.
+Para poder jugar tienes que poner la cantidad de puntos que quieres apostar. Una vez puesto los puntos le das al boton de Apuesta el cual comenzará a girar las imagenes.
 
 Para ganar puntos tienen que salir una pareja o un trio de la misma imagen, depende de cual sea se te sumará una cantidad de puntos. En caso de perder se te restará los puntos apostados a tu total de puntos.
 
